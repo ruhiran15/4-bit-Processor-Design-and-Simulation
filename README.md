@@ -91,9 +91,3 @@ README.md
 - Introduce pipelining.
 
 ---
-
-## Author
-
-Ruhi Ranjit
-
-ECE Engineering Student
